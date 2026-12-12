@@ -1,0 +1,6 @@
+invoice_id,vendor_name,amount,status
+INV-111,Mastercard,180000,PAID
+INV-112,Wipro,65000,PENDING
+INV-113,Capgemini Services,50001,PENDING
+INV-114,Oracle Systems,49999,PAID
+INV-115,Bosch,110000,PENDING
